@@ -1,11 +1,7 @@
+# Real-Time Programming Individual Assignment
 # Title: University Course Registration System using Concurrent Collections and Parallel Streams 
 Scenario <br>
-During the add/drop period, the university experiences a high volume of registration activities, with approximately 
-5,000 students accessing the system simultaneously to add, drop, or update their course enrollments. To maintain 
-system efficiency and responsiveness, the university plans to utilize Java's Concurrent Collections and Parallel 
-Streams for processing registration data. As a software developer, you are required to develop a Java application 
-that manages course registration records and performs concurrent data analysis using these technologies.
-Real-Time Programming Individual Assignment
+During the add/drop period, the university experiences a high volume of registration activities, with approximately 5,000 students accessing the system simultaneously to add, drop, or update their course enrollments. To maintain system efficiency and responsiveness, the university plans to utilize Java's Concurrent Collections and Parallel Streams for processing registration data. As a software developer, you are required to develop a Java application that manages course registration records and performs concurrent data analysis using these technologies.
 
 ## Output
 ### TASK 1
